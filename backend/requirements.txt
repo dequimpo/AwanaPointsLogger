@@ -2,7 +2,7 @@
 # Bump deliberately (Dependabot PRs or manual), preferring releases that have been out for
 # at least a couple of weeks, and keep CI's pip-audit step green.
 fastapi==0.142.4
-uvicorn==0.54.0
+uvicorn==0.55.0
 httpx==0.28.1
 msal==1.39.0
 PyJWT[crypto]==2.15.1
